@@ -1,0 +1,40 @@
+﻿incident_id,event_date,date_as_stated,event_type,description,evidence_status,source_ids
+bom,2026-12-12,From 12 Dec,First known activity,"Unauthorised access to a bank server begins, police told a court",reported,bom8
+bom,2026-12-14,14 to 17 Dec,First known activity,"1,113 unauthorised transfers",authority,bom1
+bom,2026-12-17,"17 Dec, 12:19 pm",Detection,Customer reportedly emails the bank about an unexpected debit. Some coverage gives 18 December as the detection date.,reported,bom4
+bom,2026-12-19,"19 Dec, 2:07 pm IST",Public disclosure,Bank tells BSE and NSE about a cyber security incident. The letter gives no amount.,bank,bom1; bom4
+bom,2026-12-19,19 Dec,Investigation,Police register a case (FIR),authority,bom1
+bom,2026-12-21,21 Dec,Restoration,Bank reportedly says the full amount is back in customer accounts,reported,bom4
+bom,2026-12-23,23 Dec,Investigation,Police commissioner says ₹51 crore was withdrawn as cash across 13 states,authority,bom4
+bom,2026-12-27,27 Dec,Investigation,First arrests: two people from Pune,reported,bom3; bom7
+bom,2026-12-28,28 Dec,Investigation,"Two more arrests in Rajasthan, four in all. Commissioner says ₹22 crore recovered.",authority,bom4; bom8
+bom,2026-12-29,29 Dec,Investigation,Police say they suspect part of the money became USDT. No overseas transfer established.,reported,bom8
+boi,2026-12-24,24 Dec,Public disclosure,Bank files with NSE and BSE,bank,boi1
+boi,2026-12-24,24 Dec,Service restriction,Fund transfers and beneficiary additions suspended,bank,boi1
+boi,2026-12-29,"29 Dec, 7:30 pm",Investigation,Transfers still paused; no return date announced,reported,boi5
+boi,2026-12-30,30 Dec,Investigation,Police case and ₹5.22 crore loss reported,reported,boi3; boi4
+jio,2026-12-19,19 Dec,Detection,Incident identified; system shut down within 32 minutes,bank,jio1
+jio,2026-12-30,30 Dec,Public disclosure,Parent company files after exchanges asked about media reports,bank,jio1; jio2
+csb,2026-12-24,24 Dec,Public disclosure,Bank files with BSE and NSE. Paused services already restored.,bank,csb2
+kotak,2026-12-13,"13 Dec, late night",Service restriction,"Net banking, apps and UPI interrupted",bank,kot1
+kotak,2026-12-13,13 Dec,Detection,Monitoring systems flag suspicious cloud activity,reported,kot2
+kotak,2026-12-14,14 Dec,Public disclosure,Media statement sent to exchanges,bank,kot1
+kotak,2026-12-14,14 Dec,Restoration,Services restored after a reported 19 hours,reported,kot2
+saraswat,2026-12-24,24 Dec,Detection,"Suspicious activity detected, per the chief executive",bank,sar5; sar6
+saraswat,2026-12-26,"26 Dec, evening",Service restriction,"Online transactions suspended, per the chief executive",bank,sar6
+saraswat,2026-12-27,"27 Dec, 12:32 pm",Public disclosure,Bank announces the shutdown on X,bank,sar3; sar6
+saraswat,2026-12-28,28 Dec,Restoration expected,Official expects services back by evening,reported,sar3
+saraswat,2026-12-29,"29 Dec, 7:30 pm",Investigation,No restoration announced; website still returns an error,reported,sar6
+indian,2026-12-19,About 19 Dec,Service restriction,Internet banking reportedly goes offline,reported,ind4
+indian,2026-12-23,"23 Dec, early hours",Restoration,Internet banking fully operational,reported,ind2
+indian,2026-12-23,23 Dec,Public disclosure,Bank statement carried by IANS,reported,ind2
+kvb,2026-12-26,26 Dec,Public disclosure,Bank files with exchanges. App already restored.,bank,kvb1; kvb2
+axis,2026-12-27,27 Dec,Public disclosure,Bank files with NSE and BSE,bank,axis1
+bandhan,2026-12-28,28 Dec,Detection,Incident detected,bank,ban1
+bandhan,2026-12-28,"28 Dec, late",Public disclosure,Bank files with NSE and BSE,bank,ban1
+psb,2026-12-22,22 Dec,Detection,Attempted incident detected,reported,psb2
+psb,2026-12-22,"22 Dec, evening",Public disclosure,Bank files with BSE and NSE,bank,psb2; psb3
+psb,2026-12-24,24 Dec,Service restriction,Net and mobile banking reportedly unavailable. Bank cited technical issues and did not link it to the attempt.,reported,psb4
+bob,2026-07-27,27 Jul,Earlier incident,Bank tells exchanges about a potential business email compromise,reported,bob1
+bob,2026-12-24,24 Dec,Claim published,Monitoring site reports the threat actor's post,reported,bob1
+bob,2026-12-26,By 26 Dec,Bank response,Bank says it found no evidence of a fresh incident,bank,bob1

@@ -1,0 +1,97 @@
+﻿incident_id,stage_order,attack_stage,stage_summary,stage_description,evidence_status,colour,source_ids
+bom,1,Initial access,Not established,How the intruders first got in has not been made public. Police told a court that the bank's server at its Erandwane IT department and its MahaApp system were accessed without authorisation between 12 and 17 December.,unknown,gray,bom8; bom4
+bom,2,Targeted asset,Corporate payments,"Corporate accounts reached through MahaPay, the bank's corporate payment platform.",reported,amber,bom3; bom4
+bom,3,Attacker action,Approval roles changed,"Police sources allege that maker and checker roles were tampered with and the OTP step was manipulated, so bulk transfers could go through.",reported,red,bom1; bom4
+bom,4,Observed impact,₹92.54 crore moved,"1,113 transfers went to accounts at 57 banks between 14 and 17 December.",authority,red,bom1
+bom,5,Detection,Customer spotted a debit,A corporate customer reportedly emailed the bank about a debit on 17 December. Other coverage puts detection on 18 December.,reported,amber,bom4
+bom,6,Containment,₹22 crore recovered,Pune's police commissioner put the recovered amount at ₹22 crore on 28 December. Earlier reports described ₹17.5 to 21 crore as frozen.,authority,green,bom4; bom3
+bom,7,Recovery,Accounts credited back,"₹86.14 crore reportedly went back to the roads scheme and ₹3.92 crore to BCCI. Reporting says the bank used its own funds, so this is not recovery of the stolen money.",reported,green,bom4; bom6
+bom,8,Open questions,Four arrested,"Two people from Pune and two from Rajasthan are in custody. Police have not identified who ran the attack, and suspect part of the money was turned into the cryptocurrency USDT.",reported,amber,bom8; bom4
+boi,1,Initial access,Not established,"Police have still to determine whether stolen logins, a system weakness or both let the attackers in.",unknown,gray,boi4
+boi,2,Targeted asset,Universal Application,The attempt was detected in the Universal Application transaction flow.,bank,amber,boi1
+boi,3,Attacker action,Login checks bypassed,"Attackers reportedly made the approval step show ₹1 while far larger sums moved, and altered payee details. This is described as bypassing multi-factor authentication (MFA).",reported,red,boi3; boi4
+boi,4,Observed impact,₹5.22 crore taken,"175 of 223 attempted transfers reportedly succeeded, hitting 67 customers.",reported,red,boi3; boi4
+boi,5,Detection,Customers complained,The bank's fraud team reportedly found the pattern after customers reported transfers they did not make.,reported,amber,boi3; boi4
+boi,6,Containment,Transfers suspended,Fund transfers and beneficiary additions were suspended as a precaution.,bank,green,boi1
+boi,7,Recovery,Still paused,No restoration had been announced by 7:30 pm on 29 December.,reported,amber,boi5
+boi,8,Open questions,Police case open,Maharashtra Nodal Cyber Police have registered a case. The attackers have not been identified.,reported,amber,boi3
+jio,1,Initial access,Not disclosed,The filing names a vendor system but not how it was entered.,unknown,gray,jio1
+jio,2,Targeted asset,A vendor's system,One of the vendor systems used to run the bank's network of agents.,bank,amber,jio1; jio2
+jio,3,Attacker action,111 transfers in 17 minutes,A media report alleged 111 unauthorised transactions in 17 minutes. The filing does not describe the attack.,reported,red,jio2
+jio,4,Observed impact,₹3.63 crore reported,The amount comes from media reports. The filing gave no figure.,reported,red,jio2
+jio,5,Detection,Identified 19 December,The parent company says the incident was identified on 19 December.,bank,green,jio1
+jio,6,Containment,Shut down in 32 minutes,The affected system was shut down within 32 minutes of being identified.,bank,green,jio1; jio2
+jio,7,Recovery,Fixes completed,"Investigation, root cause analysis and remediation are complete, per the filing.",bank,green,jio1; jio2
+jio,8,Open questions,Findings not published,Neither the root cause nor the vendor's name has been made public.,unknown,gray,jio1
+csb,1,Initial access,Not disclosed,The bank has not said how the accounts were reached.,unknown,gray,csb2
+csb,2,Targeted asset,Customer accounts,Certain customer accounts. The bank named no system.,bank,amber,csb2
+csb,3,Attacker action,Unauthorised transactions,The bank detected unauthorised transactions and suspects a cyber incident.,bank,red,csb2
+csb,4,Observed impact,Amount not disclosed,Customers' accounts were hit. Neither the amount nor the number of accounts was given.,bank,red,csb2
+csb,5,Detection,Detected by the bank,The bank says it detected the transactions. The date and method are not stated.,bank,amber,csb2
+csb,6,Containment,Services paused,Certain digital services were suspended as a precaution.,bank,green,csb2
+csb,7,Recovery,Services restored,The paused services are back. Refunds are not mentioned.,bank,green,csb2
+csb,8,Open questions,Cause not published,The bank has only said it suspects a cyber incident.,unknown,gray,csb2
+kotak,1,Initial access,Not disclosed,"The bank has not said what triggered the activity, or whether it was malicious.",unknown,gray,kot1
+kotak,2,Targeted asset,Cloud infrastructure,"The bank named ""parts of its cloud infrastructure"" but no specific system or provider.",bank,amber,kot1
+kotak,3,Attacker action,Suspicious activity only,The bank reported suspicious activity. It did not confirm a breach or describe any attacker action.,bank,amber,kot1
+kotak,4,Observed impact,Digital banking down,"Net banking, mobile apps and UPI were interrupted from late on 13 December. No data compromise or financial loss identified so far.",bank,red,kot1
+kotak,5,Detection,Security monitoring,The bank's own monitoring systems flagged the activity.,bank,green,kot1
+kotak,6,Containment,Precautionary shutdown,Certain services were suspended while teams worked with the cloud provider.,bank,green,kot1
+kotak,7,Recovery,Services restored,All affected services are back. Press reports put the outage at 19 hours.,bank,green,kot1; kot2
+kotak,8,Open questions,Cause not published,No root cause or final assessment has been published.,unknown,gray,kot1
+saraswat,1,Initial access,Not disclosed,The bank has not said how the incident began.,unknown,gray,sar3
+saraswat,2,Targeted asset,Not disclosed,"The bank named the channels it switched off, not the system that was targeted.",unknown,gray,sar3
+saraswat,3,Attacker action,Not disclosed,No attacker action has been described.,unknown,gray,sar3
+saraswat,4,Observed impact,Digital channels offline,Retail and corporate mobile and internet banking and the website went offline. The bank says no customer account was impacted.,bank,red,sar3; sar4
+saraswat,5,Detection,Spotted on 24 December,"The chief executive said suspicious activity was detected on 24 December, three days before the public notice.",bank,amber,sar5; sar6
+saraswat,6,Containment,Channels put on hold,The bank says it put digital channels on hold as a precaution.,bank,green,sar3
+saraswat,7,Recovery,Overdue,An official expected services back by the evening of 28 December. A day later there was no announcement and the website still returned an error.,reported,amber,sar6; sar3
+saraswat,8,Open questions,Forensic audit started,The incident was reported to RBI and a forensic audit has reportedly begun.,reported,amber,sar3
+indian,1,Initial access,Not disclosed,"Whether the bots were flooding the site, testing stolen passwords or doing something else has not been said.",unknown,gray,ind2
+indian,2,Targeted asset,Internet banking,The bank's internet banking platform.,reported,amber,ind2
+indian,3,Attacker action,Bot traffic surge,The bank is quoted as seeing a huge volume of malicious requests from addresses in India and abroad.,reported,amber,ind2
+indian,4,Observed impact,Net banking offline,Internet banking was unavailable for a reported four days. The mobile app stayed up.,reported,red,ind2; ind3
+indian,5,Detection,Traffic surge observed,The bank says it observed the traffic. Timing is not stated.,reported,amber,ind2
+indian,6,Containment,Disabled and hardened,"Internet banking was disabled as a precaution, then scanned, and firewalls were strengthened.",reported,green,ind2
+indian,7,Recovery,Restored 23 December,Internet banking was back in the early hours of 23 December.,reported,green,ind2
+indian,8,Open questions,Bot purpose unknown,"Traffic volume, purpose and any effect on accounts have not been published.",unknown,gray,ind2
+kvb,1,Initial access,Not disclosed,The bank traced activity to a few suspicious internet addresses but gave no route or cause.,unknown,gray,kvb1
+kvb,2,Targeted asset,Mobile banking app,The KVB DLite app.,bank,amber,kvb1; kvb2
+kvb,3,Attacker action,Suspected event only,The bank described a suspected event from a few suspicious internet addresses. It did not confirm an attack.,bank,amber,kvb1
+kvb,4,Observed impact,App briefly paused,Customers lost the app for a time. The bank reports no material impact.,bank,red,kvb1; kvb2
+kvb,5,Detection,Suspicious addresses seen,The bank observed the activity in its app. It did not say when.,bank,amber,kvb1
+kvb,6,Containment,Addresses blocked,The addresses were blocked and the app was paused.,bank,green,kvb2
+kvb,7,Recovery,App restored,The app was working normally by the time of the filing.,bank,green,kvb1
+kvb,8,Open questions,Cause not published,No findings have been published.,unknown,gray,kvb1
+axis,1,Initial access,Not disclosed,The filing gives no route or trigger.,unknown,gray,axis1
+axis,2,Targeted asset,Not disclosed,The filing names no system.,unknown,gray,axis1
+axis,3,Attacker action,Not disclosed,"The filing calls it a ""cyber security incident"" and says no more.",unknown,gray,axis1
+axis,4,Observed impact,No service impact,The bank's preliminary assessment found no impact on operations or business continuity. Customer data is not mentioned.,bank,amber,axis1
+axis,5,Detection,"Detected, date not stated",The bank says it detected the incident. It does not say when or how.,bank,amber,axis1
+axis,6,Containment,Measures started,"Precautionary and remedial measures were started, with no specifics.",bank,green,axis1
+axis,7,Recovery,Services never stopped,"All banking services, including digital and payments, kept running.",bank,green,axis1
+axis,8,Open questions,Assessment underway,The detailed assessment was still open when the bank filed.,bank,amber,axis1
+bandhan,1,Initial access,Not disclosed,The filing gives no route or trigger.,unknown,gray,ban1
+bandhan,2,Targeted asset,Not disclosed,The filing names no system.,unknown,gray,ban1
+bandhan,3,Attacker action,Not disclosed,The filing does not describe the incident.,unknown,gray,ban1
+bandhan,4,Observed impact,No service impact,The preliminary assessment found no impact on operations. Customer data is not addressed.,bank,amber,ban1; ban2
+bandhan,5,Detection,Found 28 December,Detected and disclosed on the same day. The method is not stated.,bank,green,ban1
+bandhan,6,Containment,"Steps taken, no detail","The bank took ""necessary steps"" on detection and listed none.",bank,amber,ban1
+bandhan,7,Recovery,Services never stopped,"Banking, digital and payment services kept running.",bank,green,ban1; ban2
+bandhan,8,Open questions,Assessment underway,A detailed assessment was still open when the bank filed.,bank,amber,ban1
+psb,1,Initial access,Not disclosed,The filing gives no route.,unknown,gray,psb3
+psb,2,Targeted asset,Not disclosed,The filing names no system.,unknown,gray,psb3
+psb,3,Attacker action,"Attempt, no detail",The bank reported an attempted incident and did not describe it.,bank,amber,psb2; psb3
+psb,4,Observed impact,No loss found so far,A preliminary assessment found no financial loss to the bank or customers.,bank,amber,psb2; psb3
+psb,5,Detection,Detected 22 December,Press coverage of the filing gives 22 December. The method is not stated.,reported,amber,psb2
+psb,6,Containment,"Remedial steps, no detail",Remedial measures are mentioned but not described.,bank,amber,psb2; psb3
+psb,7,Recovery,Not disclosed,The bank has not said whether anything needed restoring.,unknown,gray,psb3
+psb,8,Open questions,Assessment underway,The detailed assessment was still open when the bank filed.,bank,amber,psb3
+bob,1,Initial access,Not disclosed,"No route has been shown for the new claim. The bank ties the reports to a July 2026 incident, which it disclosed as a potential business email compromise.",unknown,gray,bob1
+bob,2,Targeted asset,Customer records claimed,A threat actor claims to hold account-opening forms and banking records.,claimed,purple,bob1
+bob,3,Attacker action,5 TB leak claimed,The actor claims about 5 TB of data. No download link or proof-of-compromise file was posted.,claimed,purple,bob1
+bob,4,Observed impact,Nothing verified,The monitoring site that reported the post called it unverified.,claimed,purple,bob1
+bob,5,Detection,"Forum post, 24 December",A dark-web monitoring site reported the post on 24 December.,reported,amber,bob1
+bob,6,Containment,July steps cited,The bank says the earlier matter was promptly addressed.,bank,green,bob1
+bob,7,Recovery,Not applicable,"No service disruption was reported, so there was nothing to restore.",reported,gray,bob2
+bob,8,Open questions,Bank disputes it,The bank found no evidence of a fresh incident. Whether the data is real has not been independently checked.,bank,amber,bob1
